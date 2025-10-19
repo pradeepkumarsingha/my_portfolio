@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pradeep Kumar Singha - AI/ML Portfolio</title>
+    
+    <!-- External Libraries -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.11.0/math.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    
+  
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loader" id="loader">
+        <div class="loader-circle"></div>
+    </div>
+
+    <div class="tech-loader" id="loader">
+  <div class="orbit">
+    <i class="fas fa-laptop-code"></i>
+    <i class="fas fa-robot"></i>
+    <i class="fas fa-network-wired"></i>
+    <i class="fas fa-microchip"></i>
+  </div>
+  <div class="loader-text">Initializing  Systems...</div>
+</div>
+
+
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">Pradeep</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#internships">Internships</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h1>Pradeep Kumar Singha</h1>
+        <p>AI/ML Engineer | Mern Stack Developer | Generative AI Enthusiast</p>
+        
+        <div class="skills-container">
+            <div class="skill-pill">AI/ML</div>
+            <div class="skill-pill">Java</div>
+            <div class="skill-pill">Generative AI</div>
+            <div class="skill-pill">NLP</div>
+            <div class="skill-pill">SQL</div>
+        </div>
+        
+        <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>I'm a passionate AI/ML Engineer and Java Developer with a strong foundation in artificial intelligence, machine learning, and software development. My journey in technology began with a curiosity about how machines can learn and make decisions, leading me to specialize in cutting-edge AI technologies.</p>
+                <p>With experience in both industry and research settings, I've developed a comprehensive skill set that includes natural language processing, generative AI, and robust software engineering practices. I'm particularly interested in the intersection of AI and practical applications that can solve real-world problems.</p>
+                <p>When I'm not coding or training models, you can find me exploring the latest advancements in AI, contributing to open-source projects, or sharing knowledge with the tech community.</p>
+                
+                <div class="skill-matrix">
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>AI/ML</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Java</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Generative AI</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>NLP</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="75%"></div>
+                        </div>
+                    </div>
+                   <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Python</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="75%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Express</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="75%"></div>
+                        </div>
+                    </div>
+                   
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>React</span>
+                            <span>70%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="75%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>MongoDB</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="75%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="about-visual" id="about-visual"></div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid">
+            <!-- Scientific Calculator Project -->
+            <div class="project-card">
+                <div class="project-header">
+                    <h3 class="project-title">Scientific Calculator</h3>
+                    <p class="project-description">A feature-rich scientific calculator with advanced functions including trigonometry, logarithms, matrix operations, and statistical calculations. Built with responsive design and keyboard support.All the scientific operations are performed.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">HTML5</span>
+                        <span class="tech-tag">CSS3</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">Math.js</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="calc-demo-btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        <a href="#"><i class="fab fa-github"></i> GitHub</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Placeholder Project 1 -->
+            <div class="project-card">
+                <div class="project-header">
+                    <h3 class="project-title">Automated Attendance System</h3>
+                    <p class="project-description">The Automated Attendance System is an intelligent application designed to streamline attendance tracking using facial recognition and AI technologies. The system captures real-time images or video of participants, identifies individuals, and automatically records their attendance, reducing manual effort and errors.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">TensorFlow</span>
+                        <span class="tech-tag">Django</span>
+                        <span class="tech-tag">NLP</span>
+                    </div>
+                    <!-- <div class="project-links">
+                        <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        <a href="#"><i class="fab fa-github"></i> GitHub</a>
+                    </div> -->
+                </div>
+            </div>
+            
+            <!-- Placeholder Project 2 -->
+            <div class="project-card">
+                <div class="project-header">
+                    <h3 class="project-title">Crop Disease Detection</h3>
+                    <p class="project-description">The Crop Disease Detection system is an AI-powered application designed to identify and classify diseases in crops using images of leaves. By leveraging computer vision and deep learning techniques, the system can accurately detect common crop diseases and provide actionable insights for farmers</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">PyTorch</span>
+                        <span class="tech-tag">Transformers</span>
+                        <span class="tech-tag">Streamlit</span>
+                    </div>
+                    <!-- <div class="project-links">
+                        <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        <a href="#"><i class="fab fa-github"></i> GitHub</a>
+                    </div> -->
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-header">
+                    <h3 class="project-title">Vehicle Recognition System</h3>
+                    <p class="project-description">The Vehicle Recognition System is an AI-powered application designed to automatically identify and classify vehicles from images or video streams. Leveraging advanced computer vision techniques and machine learning algorithms, the system can detect vehicle types, license plates, and other key attributes with high accuracy..</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">PyTorch</span>
+                        <span class="tech-tag">Transformers</span>
+                        <span class="tech-tag">OpenCV</span>
+                    </div>
+                    <!-- <div class="project-links">
+                        <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        <a href="#"><i class="fab fa-github"></i> GitHub</a>
+                    </div> -->
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-header">
+                    <h3 class="project-title">Pradeep Academy</h3>
+                    <p class="project-description">Pradeep Academy is a modern, interactive learning platform designed to empower students and tech enthusiasts with practical knowledge in programming, AI/ML, and emerging technologies. The platform offers a range of features including Courses, User Registration, Login, and Contact options, making learning personalized and engaging. In this all the modern functionality are added for the student so that it is easy for then to learn with fun.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Node</span>
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Express</span>
+                        <span class="tech-tag">MongoDB</span>
+
+                    </div>
+                    <!-- <div class="project-links">
+                        <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        <a href="#"><i class="fab fa-github"></i> GitHub</a>
+                    </div> -->
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-header">
+                    <h3 class="project-title">Book Nexus – Library Borrowing and Returning System</h3>
+                    <p class="project-description">Book Nexus is a comprehensive library management system designed to simplify the borrowing and returning of books. The system allows users to search for books, check availability, borrow or return items, and track their borrowing history efficiently.Built with a focus on user convenience and administrative control, Book Nexus streamlines library operations.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Java</span>
+                        <span class="tech-tag">Swing</span>
+                        <span class="tech-tag">MySQL</span>
+                    </div>
+                    <!-- <div class="project-links">
+                        <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        <a href="#"><i class="fab fa-github"></i> GitHub</a>
+                    </div> -->
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-header">
+                    <h3 class="project-title">Flight Route Management System</h3>
+                    <p class="project-description">The Flight Route Management System is an advanced application designed to manage and optimize airline flight routes efficiently. The system allows airlines to plan, monitor, and update flight schedules, routes, and operational details in real time.Built with a focus on accuracy and scalability, it helps reduce operational costs, improve route planning with proper information, and enhance overall airline efficiency so that the Customer experience is Excellent.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Java</span>
+                        <span class="tech-tag">Swing</span>
+                        <span class="tech-tag">MySQL</span>
+                    </div>
+                    <!-- <div class="project-links">
+                        <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        <a href="#"><i class="fab fa-github"></i> GitHub</a>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications">
+        <h2 class="section-title">Certifications</h2>
+        <div class="certifications-container">
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+                <h3 class="cert-title">Introduction to Generative AI</h3>
+                <p class="cert-issuer">Coursera</p>
+                <p class="cert-date">2024</p>
+            </div>
+            
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fas fa-graduation-cap"></i></div>
+                <h3 class="cert-title">NPTEL Courses</h3>
+                <p class="cert-issuer">3 Courses Completed</p>
+                <p class="cert-date">2023-2025</p>
+            </div>
+            
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fas fa-rocket"></i></div>
+                <h3 class="cert-title">Overview of Geocomputation and Geo-web Services</h3>
+                <p class="cert-issuer">Indian Space Research Organisation</p>
+                <p class="cert-date">2023</p>
+            </div>
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fas fa-coffee"></i></div>
+                <h3 class="cert-title">Java</h3>
+                <p class="cert-issuer">LetsUpgrad</p>
+                <p class="cert-date">2023</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Internships Section -->
+    <section id="internships">
+        <h2 class="section-title">Internships</h2>
+        <div class="internships-container">
+            <div class="internship-card">
+                <div class="company-logo"><i class="fas fa-code"></i></div>
+                <h3 class="internship-title">Java Intern</h3>
+                <p class="internship-company">Odisha Computer Application Center</p>
+                <p class="internship-duration">June 2024 - August 2024</p>
+                <div class="internship-details">
+                    <p>Developed and maintained Java applications for enterprise clients. Participated in code reviews and implemented best practices for software development.</p>
+                </div>
+            </div>
+            
+            <div class="internship-card">
+                <div class="company-logo"><i class="fas fa-brain"></i></div>
+                <h3 class="internship-title">AI/ML Intern</h3>
+                <p class="internship-company">Central Tool and Training Center</p>
+                <p class="internship-duration">July 2025- March 2025</p>
+                <div class="internship-details">
+                    <p>Worked on machine learning projects focusing on predictive analytics and natural language processing. Developed models that improved operational efficiency by 25%.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-title">Contact Me</h2>
+        <div class="contact-container">
+            <div class="contact-form">
+                <form action="https://formsubmit.co/mr.pradeepkumarsingha@gmail.com" method="POST">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" name="name" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" name="email" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" name="subject" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea name="message" class="form-control" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+            
+            <div class="contact-info">
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div class="info-text">
+                        <h3>Location</h3>
+                        <p>Benuda, Bhograi, Balasore, Odisha, 756035</p>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                    <div class="info-text">
+                        <h3>Email</h3>
+                        <p>mr.pradeepkumarsingha@gmail.com</p>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+                    <div class="info-text">
+                        <h3>Phone</h3>
+                        <p>+91 7855900487</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="social-links">
+            <a href="https://github.com/pradeepkumarsingha"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/pradeep-kumar-singha"><i class="fab fa-linkedin"></i></a>
+            <a href="https://x.com/Pradee_kumar_?s=09"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.instagram.com/hey.its.me.pradeep/"><i class="fab fa-instagram"></i></a>
+        </div>
+        
+        <div class="ai-quote" id="aiQuote">
+            "The future belongs to those who believe in the beauty of their dreams and the power of artificial intelligence."
+        </div>
+        
+        <p class="footer-text">© 2023 Pradeep Kumar Singha. All rights reserved.</p>
+    </footer>
+
+    <!-- Calculator Modal -->
+    <div class="modal" id="calculatorModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 style="text-align: center; margin-bottom: 20px; color: var(--primary);">Scientific Calculator</h2>
+            <div class="calculator">
+                <div class="calc-display" id="calcDisplay">0</div>
+                <div class="calc-buttons">
+                    <button class="calc-btn clear">C</button>
+                    <button class="calc-btn">±</button>
+                    <button class="calc-btn">%</button>
+                    <button class="calc-btn operator">÷</button>
+                    
+                    <button class="calc-btn">7</button>
+                    <button class="calc-btn">8</button>
+                    <button class="calc-btn">9</button>
+                    <button class="calc-btn operator">×</button>
+                    
+                    <button class="calc-btn">4</button>
+                    <button class="calc-btn">5</button>
+                    <button class="calc-btn">6</button>
+                    <button class="calc-btn operator">−</button>
+                    
+                    <button class="calc-btn">1</button>
+                    <button class="calc-btn">2</button>
+                    <button class="calc-btn">3</button>
+                    <button class="calc-btn operator">+</button>
+                    
+                    <button class="calc-btn">0</button>
+                    <button class="calc-btn">.</button>
+                    <button class="calc-btn equals">=</button>
+                    <button class="calc-btn operator">√</button>
+                    
+                    <button class="calc-btn">sin</button>
+                    <button class="calc-btn">cos</button>
+                    <button class="calc-btn">tan</button>
+                    <button class="calc-btn">log</button>
+                    
+                    <button class="calc-btn">π</button>
+                    <button class="calc-btn">e</button>
+                    <button class="calc-btn">x²</button>
+                    <button class="calc-btn">x^</button>
+                </div>
+            </div>
+        </div>
+    </div>
+  
+    <script src="script.js"></script>
+</body>
+</html>
